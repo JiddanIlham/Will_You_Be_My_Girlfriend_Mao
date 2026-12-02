@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { animate } from "animejs";
 import { useNavigate } from "react-router-dom";
 const MESSAGES = [
-  "Will you be my girlfriend? 💕",
+  "Mao, Will you be my girlfriend? 💕",
   "Are you sure? 🥺",
   "That's not it bestie 😭",
   "Why are you like this 😤",
