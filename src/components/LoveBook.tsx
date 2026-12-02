@@ -17,7 +17,7 @@ const PAGES = [
     emoji: "🌱",
     content: [
       "The first time I met you in discord server, felt surreal—like an unplanned story unfolding. Chatting with you on Discord gradually became the best part of my day.",
-      "The day I confessed my feelings was one of the most heart-pounding moments of my life. When you replied, "Yes, maybe," it felt as though the world stood still for a brief moment—in the most beautiful way possible.",
+      "The day I confessed my feelings was one of the most heart-pounding moments of my life. When you replied, Yes maybe it felt as though the world stood still for a brief moment—in the most beautiful way possible.",
     ],
   },
   {
