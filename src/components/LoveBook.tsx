@@ -8,7 +8,6 @@ const PAGES = [
     content: [
       "If love had a beginning for me, it would look exactly like you.",
       "It started with a chance encounter—sharing small moments, like simple conversations, without realizing just how meaningful they truly were—until, eventually, I found myself in love with you. It feels as though fate had been quietly writing our story all along.",
-      "You came back into my life when I least expected it, and suddenly ordinary days started feeling like something worth remembering.",
       "This book is not just pages filled with words. It's a small piece of my heart, written for the girl who made love feel real.",
     ],
   },
