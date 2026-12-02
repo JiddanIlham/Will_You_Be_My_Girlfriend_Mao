@@ -7,7 +7,7 @@ const PAGES = [
     emoji: "💌",
     content: [
       "If love had a beginning for me, it would look exactly like you.",
-      "From being two kids in the same school, sharing small moments without realising their weight, to meeting again years later when life somehow brought us back  it feels like destiny had been quietly writing our story all along.",
+      "It started with a chance encounter—sharing small moments, like simple conversations, without realizing just how meaningful they truly were—until, eventually, I found myself in love with you. It feels as though fate had been quietly writing our story all along.",
       "You came back into my life when I least expected it, and suddenly ordinary days started feeling like something worth remembering.",
       "This book is not just pages filled with words. It's a small piece of my heart, written for the girl who made love feel real.",
     ],
@@ -16,20 +16,8 @@ const PAGES = [
     title: "The Beginning",
     emoji: "🌱",
     content: [
-      "The first time I met you in Grade XX, I never imagined you would become this important to me. Back then, we were just school friends  same bus rides, small conversations.",
-      "When you changed schools in Class XX, life moved on. But fate had different plans.",
-      "Meeting you again in XXth grade felt unreal  like a story getting a second chance. Talking to you on Instagram slowly became the best part of my day.",
-      "The day I confessed my feelings was one of the most nervous moments of my life. When you said yes  it honestly felt like the world stopped for a second. In the best way possible.",
-    ],
-  },
-  {
-    title: "My Favourite Memories",
-    emoji: "🎞️",
-    content: [
-      "It's impossible to choose just one memory with you, because every moment somehow becomes special when you're in it.",
-      "From holding your hand for the first time, to sitting together on the school bus. From laughing at the most random things, to sharing my first kiss with you.",
-      "What I love most is how comfortable everything feels with you. Even the simplest moments become beautiful, simply because they're ours.",
-      "Sometimes I replay them in my head for no reason at all. Just because they make me smile.",
+      "The first time I met you in discord server, felt surreal—like an unplanned story unfolding. Chatting with you on Discord gradually became the best part of my day.",
+      "The day I confessed my feelings was one of the most heart-pounding moments of my life. When you replied, "Yes, maybe," it felt as though the world stood still for a brief moment—in the most beautiful way possible.",
     ],
   },
   {
@@ -37,7 +25,7 @@ const PAGES = [
     emoji: "🌹",
     content: [
       "There are so many things I love about you that words honestly don't feel enough.",
-      "I love how confident you are, and the graceful way you carry yourself. I love your smile, your eyes, your voice  and the way your presence alone can turn my worst days lighter.",
+      "I love how confident you are, and the graceful way you carry yourself. I love your smile, your eyes, your voice, and the way your very presence can make even my worst days feel a little lighter—even though we have never actually met.",
       "But more than anything, I love your heart.",
       "The way you care for people  so purely, so genuinely  makes you feel less like a girlfriend and more like home. I feel incredibly lucky to be someone you chose to share it with.",
     ],
@@ -59,7 +47,7 @@ const PAGES = [
       "When I think about my future, the picture always somehow has you in it.",
       "I imagine us growing together  supporting each other through every phase, every storm, every beautiful ordinary Tuesday.",
       "I want us to be not just lovers, but best friends. The kind that still make each other laugh after years, who still choose each other on the hard days.",
-      "And one day, I want to marry the same girl who once sat with me on a school bus  and unknowingly became my favourite person in the world. You, always. 🌹",
+      "And one day, I want to marry the girl I met by chance somewhere who, without me realizing it, has become the most precious person in my world. It has always been you, Nasuwa. 🌹",
     ],
   },
 ];
