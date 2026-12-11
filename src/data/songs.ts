@@ -1,8 +1,8 @@
 export const FEATURED_SONGS = [
   {
-    id: "u2ah9tWTkmk",
-    title: "Ordinary",
-    artist: "Alex Warren",
+    id: "hQ-wYw4hP84",
+    title: "Janji Suci",
+    artist: "Yovie & Nuno",
   },
   {
     id: "fTrqoVSrw1Y",
